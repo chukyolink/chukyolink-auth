@@ -50,7 +50,7 @@ jobs:
         NODE_ENV: development
     - name: Push to GitHub
       if: ${{ inputs.autofix }}
-      uses: EndBug/add-and-commit@v10.0.0
+      uses: EndBug/add-and-commit@v11.0.0
       with:
         default_author: github_actions
         message: |
