@@ -4,4 +4,5 @@
 export * from './albo.ts';
 export * from './cubics.ts';
 export * from './manabo.ts';
+export * from './passkey.ts';
 export * from './shib.ts';
